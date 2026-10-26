@@ -1,0 +1,5 @@
+# Generated/modified by AI Kilo Code 7.8.17-gratex-023, used model gti-litellm/deepseek-v4.1-flash
+node_modules/
+release/
+*.tgz
+.DS_Store

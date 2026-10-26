@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json.schemastore.org/package.json",
+  "name": "kilo-git-rules",
+  "version": "0.2.0",
+  "description": "Hook-only Kilo Code plugin enforcing git deny rules over the canonical bash command form. Self-contained: vendored web-tree-sitter runtime and git-extended tree-sitter-bash grammar.",
+  "type": "module",
+  "main": "./src/index.ts",
+  "module": "./src/index.ts",
+  "exports": {
+    "./server": "./src/index.ts"
+  },
+  "files": [
+    "src",
+    "vendor"
+  ],
+  "scripts": {
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "kilo",
+    "kilo-code",
+    "kilo-plugin",
+    "git",
+    "permissions"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@kilocode/plugin": "7.8.14",
+    "@types/bun": "latest",
+    "typescript": "^5.6.0",
+    "web-tree-sitter": "0.25.10"
+  }
+}
