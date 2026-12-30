@@ -30,8 +30,6 @@ blocked on the **canonical** form:
 Every cell is asserted by `test/with-and-without-plugin.test.ts` (24 tests, ported from
 roo-common's `git-push-c-flag.test.ts`, ashlin/roo-common#82) — run
 `bun test test/with-and-without-plugin.test.ts`.
-The root-cause analysis of the WITHOUT column lives in roo-common's
-[`git-push-c-flag-permission-gap.md`](https://gitlab.ashlin.gratex.ai/ashlin/roo-common/-/blob/main/doc/04-tech/13-technology-product-mapping/Coding-Agents/kilo-code/permissions/git-push-c-flag-permission-gap.md).
 
 ## Install
 
